@@ -39,17 +39,30 @@ These latter two methods will not connect to the centralised repository here on 
 Extension documentation and bug reports — https://github.com/jeinselen/Blender-ProductionKit
 
 - Audio Waveforms
-  - Renders audio clips from the Sequencer as waveforms in the Dope Sheet and Timeline views
+  - Renders audio clips from the Sequencer (including child and parent sequences) as waveforms in the Dope Sheet, Timeline, Graph Editor, and NLA views
 - BPM Overlay
-  - Draws custom beat and measure markers in the Dope Sheet and Timeline views
+  - Draws custom beat and measure markers over the Dope Sheet, Timeline, Graph Editor, NLA, and Sequencer
 - Color Palette
   - Creates a color palette in the 3D Viewport sidebar using external plain text storage for easy multi-project usage and transport
 - Cycle Transforms
   - Swaps position, rotation, and scale transforms between two or more selected objects
 - Driver Functions
-  - Adds custom value drivers and a GUI for setting them up, including timeline values based on markers, random, wiggle, and curve-at-time functions
+  - Adds custom value drivers and a GUI for setting them up, including eased interpolation, timeline values based on markers (including name matching with `markerMatch()`), random, wiggle, and curve-at-time functions
+  - Utilities for find & replace, updating legacy drivers, and deleting orphaned drivers
+- Driver Pickwhip
+  - Adds the driver eyedropper and arm/connect options to property context menus, allowing free UI navigation between source and destination
+- Easing Adjust
+  - Graph Editor and Dope Sheet sidebar panel with keyframe easing overrides and presets
+- Math Expression Nodes
+  - Converts Python math expressions into Geometry, Shader, or Compositor node groups that can be edited and updated in place
+- Node Layout
+  - Sets node width, aligns selected nodes, and resets node locations
 - Project Versioning
   - Quick shortcuts for saving numbered project files in an archive location
+- Sequence Scene Link
+  - Per-workspace option to lock the Sequence view to the globally active scene
+- Strip Time
+  - Sequencer sidebar panel and hotkeys for snapping strips to the playhead or timeline range and setting numeric start, end, and trim values
 - Transfer to Scene
   - Adds move, copy, and link options to the Outliner context menu
 - Update Images
@@ -71,16 +84,20 @@ Extension documentation and bug reports — https://github.com/jeinselen/Blender
   - Stores geometry in a project-specific clipboard for easy copy/paste between mesh or curve objects
 - Edit Attribute
   - Create and edit attributes for mesh and curve objects, including value gradients between specified positions
+- Image Mesh
+  - Import alpha images as mesh islands with automatic segmentation, and re-import with new settings while preserving material edits
 - Mesh Align
   - Shift object geometry relative to origin based on bounding box
 - Planar UV
   - Projects UV coordinates from a specified axis using numerical scale inputs for repeatability
 - Point Array
-  - Generates vertex point arrays in various patterns, including cubic grid, golden spiral, poisson packing
+  - Generates vertex point arrays in various patterns, including cubic grid, golden spiral, poisson packing, rectangle, triangle, hexagon, random walk, and QR code
 - Radial Offset
   - Offsets vertices using radial coordinates, useful for increasing radial scales by a specified distance
 - Segment Mesh
   - Breaks up large contiguous meshes into chunks, useful for partitioning maps for use in game engines
+- UV Mesh
+  - Bake selected UV map of an evaluated mesh into a new 2D mesh object
 - Vertex Quantize
   - Snaps vertices to customisable XYZ steps
 
@@ -102,11 +119,15 @@ Extension documentation and bug reports — https://github.com/jeinselen/Blender
 - Autosave Images
   - Automatically saves every render in a specified folder using custom name and formatting
 - Autosave Videos
-  - Automatically processes image sequences using FFmpeg after rendering completes
+  - Automatically processes image sequences using FFmpeg after rendering completes, with the option to keep single-frame sequences as still images
 - Render Batch
   - One-click rendering of collections, items, cameras, or texture folders to individual images or sequences
 - Render Node
-  - One-click baking of specific material nodes to texture files
+  - One-click baking of specific material nodes to texture files, including non-mesh items via a temporary meshing step
+- Render Screenshot
+  - Saves high-resolution images of selected nodes or entire node trees (Geometry, Material, and Compositing) by stitching multiple captures
+- Render Settings Sync
+  - Copies render, output, and Render Kit settings from the active scene to other selected scenes
 - Render Proxy
   - Shortcut for triggering a proxy render with resolution and engine settings
 - Render Region
@@ -128,16 +149,30 @@ This is an _experimental_ feature for rendering over the local network and is no
 
 Extension documentation and bug reports — https://github.com/jeinselen/Blender-DeliveryKit
 
-- Unity 3D (FBX)
-- ThreeJS (GLB)
-- Godot (GLTF)
-- Element3D (OBJ)
-- Xcode (USDZ)
-- 3D Printing (STL)
-- Item Position (CSV)
-- Item Vertices (CSV)
-- SplineMaker (JSON)
-- NURBS translation (SVG)
+- I/O formats:
+  - CSV Data
+    - Import `X, Y, Z` rows as mesh point positions or translation keyframes
+    - Export mesh point positions or translation keyframes as `X, Y, Z` rows (with controls for channel assignments and positive/negative inversion)
+  - Splinemaker ([NURBS based VR editing app](https://github.com/jeinselen/Godot-SplineMaker) for Quest 3 and Steam Frame)
+    - Import Splinemaker JSON files as NURBS splines
+    - Export NURBS splines as Splinemaker JSON files
+  - SVG Curve
+    - Import SVG vectors as curve objects (NURBS)
+    - Export curve objects as SVG vectors (Bézier)
+  - SVG Mesh
+    - Import SVG files as meshes, each element offset on the Z axis to preserve layer sorting, and fill colour as mesh attribute (basic support only)
+    - Export mesh silhouettes or UV maps as SVG vectors (silhouette calculated from specified axis or current view)
+- Export presets (with dynamic naming and export location):
+  - Unity 3D and Unreal Engine (FBX)
+  - ThreeJS (GLB)
+  - Godot (GLTF)
+  - Element3D (OBJ)
+  - Xcode (USDZ)
+  - 3D Printing (STL)
+  - Item Position (CSV)
+  - Item Vertices (CSV)
+  - SplineMaker (JSON)
+- Curve translation between Bézier and NURBS (standalone operator that's used during conversion between SVG and Blender splines)
 
 
 
