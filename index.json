@@ -7,7 +7,7 @@
       "id": "Launch_Delivery_Kit",
       "name": "Launch Delivery Kit",
       "tagline": "Quickly export selections to a folder in a variety of formats",
-      "version": "0.1.2",
+      "version": "0.1.5",
       "type": "add-on",
       "maintainer": "John Einselen <jeinselen@gmail.com>",
       "license": [
@@ -27,8 +27,8 @@
         "Scene"
       ],
       "archive_url": "./Launch_DeliveryKit.zip",
-      "archive_size": 41743,
-      "archive_hash": "sha256:c35e61c3c55e18e2158c906ec1833fd39e78c512ba59473a4f4c45a564c85497"
+      "archive_size": 51730,
+      "archive_hash": "sha256:42c458354842800c58aeeafd38f65aa612834fb86e2c2f9f1736aeae6d032cbd"
     },
     {
       "schema_version": "1.0.0",
@@ -61,7 +61,7 @@
       "id": "Launch_Production_Kit",
       "name": "Launch Production Kit",
       "tagline": "Production shortcuts and toolsets",
-      "version": "0.2.2",
+      "version": "0.2.9",
       "type": "add-on",
       "maintainer": "John Einselen <jeinselen@gmail.com>",
       "license": [
@@ -83,15 +83,15 @@
         "Scene"
       ],
       "archive_url": "./Launch_ProductionKit.zip",
-      "archive_size": 54861,
-      "archive_hash": "sha256:bf683a9c227ac635e68046de7fd0525864eb30497cdee1ab2fe2db98b8f27bf2"
+      "archive_size": 86618,
+      "archive_hash": "sha256:225e7c439ea4775be0c2c9996054a8e26def67bfc516ebdc0307c175d0b4f6cb"
     },
     {
       "schema_version": "1.0.0",
       "id": "Launch_Mesh_Kit",
       "name": "Launch Mesh Kit",
       "tagline": "Geometry tools for copy/paste, arrays, UV mapping and more",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "type": "add-on",
       "maintainer": "John Einselen <jeinselen@gmail.com>",
       "license": [
@@ -99,6 +99,9 @@
       ],
       "blender_version_min": "4.5.0",
       "website": "https://github.com/jeinselen/Blender-MeshKit",
+      "permissions": {
+        "files": "Import source images from disk"
+      },
       "tags": [
         "3D View",
         "Modeling",
@@ -112,15 +115,15 @@
         "3"
       ],
       "archive_url": "./Launch_MeshKit.zip",
-      "archive_size": 134592,
-      "archive_hash": "sha256:75026844f3c3b884ff2c6ac1a4c6b95f242ed52286c27488a2096ff1488b8be8"
+      "archive_size": 143571,
+      "archive_hash": "sha256:3fd63e0a01abdf368c63098724f9b5208e0f55d70487435cf9c42ac30c1cedb3"
     },
     {
       "schema_version": "1.0.0",
       "id": "Launch_Render_Kit",
       "name": "Launch Render Kit",
       "tagline": "Render variables, autosave, video, batch, proxy, region tools",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "type": "add-on",
       "maintainer": "John Einselen <jeinselen@gmail.com>",
       "license": [
@@ -142,8 +145,8 @@
         "Scene"
       ],
       "archive_url": "./Launch_RenderKit.zip",
-      "archive_size": 71179,
-      "archive_hash": "sha256:7ada16f3fd59c0dfc0bcef2c575a0c3bbe7ebb0b7d26a727a54cb7bb84cbbc2b"
+      "archive_size": 72036,
+      "archive_hash": "sha256:7509009a7d7519047376f063fcbf640f9fb2d25dc0f661a82ea0cf2d6f268df5"
     }
   ]
 }
